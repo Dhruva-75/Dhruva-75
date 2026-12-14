@@ -1,17 +1,18 @@
 # Hi, I'm Dhruva Ghodke 👋
 
-### Electronics & Communication Engineering Student | Aspiring Embedded Systems Engineer
+### ECE Undergraduate | Aspiring Embedded Systems & PCB Design Engineer
 
-I'm an ECE undergraduate at **KLE Technological University**, graduating in 2027. I'm interested in Embedded Systems, Firmware Development, IoT, and practical electronics projects.
+I'm an Electronics and Communication Engineering undergraduate at **KLE Technological University**, graduating in 2027.
 
-I enjoy learning by building projects that combine hardware and software.
+I'm interested in **Embedded Systems, Firmware Development, PCB Design, IoT, and Electronics Hardware**. I enjoy learning by building practical hardware and software projects.
 
 ### 🛠️ Technical Skills
 
 - **Programming:** C, C++, Python
-- **Embedded & Hardware:** ESP32, Arduino, sensor interfacing
-- **Communication:** I²C, UART, SPI fundamentals
+- **Embedded Systems:** ESP32, Arduino, sensor interfacing
+- **Communication Protocols:** I²C, UART, SPI fundamentals
 - **IoT & Applications:** Firebase, Flutter
+- **PCB & Electronics:** Basic electronic circuits, component interfacing, hardware prototyping; currently developing PCB design skills
 - **AI & Development:** LangChain, Streamlit, Git, GitHub
 
 ### 🚀 Projects
@@ -26,14 +27,15 @@ I enjoy learning by building projects that combine hardware and software.
   Academic electronics project featuring short-circuit protection, assembled and soldered on a general-purpose perforated board.
 
 - **Human vs AI Voice Detection**  
-  An academic audio-classification project. More implementation details will be added with the project documentation.
+  An academic audio-classification project using a CNN-based approach.
 
 ### 📚 Currently Learning
 
 - Embedded C and microcontroller programming
 - Firmware development and peripheral interfacing
+- PCB design and schematic development
 - Real-time operating systems (RTOS)
-- Embedded systems debugging and testing
+- Electronics hardware design and debugging
 
 ### 🤝 Connect With Me
 
@@ -42,4 +44,4 @@ I enjoy learning by building projects that combine hardware and software.
 
 ---
 
-⭐ *I'm continuously learning and building projects in Embedded Systems and IoT.*
+⭐ *Continuously learning, building, and exploring Embedded Systems, PCB Design, and IoT.*
